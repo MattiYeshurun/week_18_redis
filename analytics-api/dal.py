@@ -18,7 +18,7 @@ def get_distance_distribution(coll):
 
 #4
 
-def getlow_visibility_high_activity(coll):
+def get_low_visibility_high_activity(coll):
     res = coll.find()
     return list(res)
 
